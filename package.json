@@ -5,6 +5,7 @@
   "description": "A scalable fintech frontend monorepo for Corporate, Customer, Admin and Branch portals.",
   "license": "UNLICENSED",
   "packageManager": "pnpm@10.28.0",
+  "type": "module",
   "scripts": {
     "dev": "pnpm --parallel --filter './apps/*' dev",
     "dev:corporate": "pnpm --filter @fintech/corporate-portal dev",
@@ -16,11 +17,19 @@
     "build:customer": "pnpm --filter '@fintech/customer-portal...' build",
     "build:admin": "pnpm --filter '@fintech/admin-portal...' build",
     "build:branch": "pnpm --filter '@fintech/branch-portal...' build",
-    "lint": "pnpm -r --if-present lint",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
     "typecheck": "pnpm -r --if-present typecheck",
     "test": "pnpm -r --if-present test"
   },
   "devDependencies": {
-    "typescript": "^7.0.2"
+    "@eslint/js": "^10.0.1",
+    "@fintech/eslint-config": "workspace:*",
+    "eslint": "^10.17.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.8",
+    "globals": "^17.15.0",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.76.0"
   }
 }
