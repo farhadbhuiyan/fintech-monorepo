@@ -60,11 +60,28 @@ importers:
 
   apps/customer-portal: {}
 
-  design-system/icons: {}
+  design-system/icons:
+    dependencies:
+      react:
+        specifier: ^19.0.0
+        version: 19.3.1
 
   design-system/tokens: {}
 
-  packages/ui: {}
+  packages/ui:
+    dependencies:
+      '@fintech/icons':
+        specifier: workspace:*
+        version: link:../../design-system/icons
+      '@fintech/tokens':
+        specifier: workspace:*
+        version: link:../../design-system/tokens
+      react:
+        specifier: ^19.0.0
+        version: 19.3.1
+      react-dom:
+        specifier: ^19.0.0
+        version: 19.3.1(react@19.3.1)
 
   packages/utils: {}
 
@@ -1440,10 +1457,10 @@ snapshots:
       - supports-color
       - tsrs
 
-  '@typescript-eslint/eslint-plugin@8.76.0(@typescript-eslint/parser@8.76.0(eslint@10.17.0)(typescript@5.9.3))(eslint@9.39.5)(typescript@5.9.3)':
+  '@typescript-eslint/eslint-plugin@8.76.0(@typescript-eslint/parser@8.76.0(eslint@9.39.5)(typescript@5.9.3))(eslint@9.39.5)(typescript@5.9.3)':
     dependencies:
       '@eslint-community/regexpp': 4.12.4
-      '@typescript-eslint/parser': 8.76.0(eslint@10.17.0)(typescript@5.9.3)
+      '@typescript-eslint/parser': 8.76.0(eslint@9.39.5)(typescript@5.9.3)
       '@typescript-eslint/scope-manager': 8.76.0
       '@typescript-eslint/type-utils': 8.76.0(eslint@9.39.5)(typescript@5.9.3)
       '@typescript-eslint/utils': 8.76.0(eslint@9.39.5)(typescript@5.9.3)
@@ -2136,7 +2153,7 @@ snapshots:
 
   typescript-eslint@8.76.0(eslint@9.39.5)(typescript@5.9.3):
     dependencies:
-      '@typescript-eslint/eslint-plugin': 8.76.0(@typescript-eslint/parser@8.76.0(eslint@10.17.0)(typescript@5.9.3))(eslint@9.39.5)(typescript@5.9.3)
+      '@typescript-eslint/eslint-plugin': 8.76.0(@typescript-eslint/parser@8.76.0(eslint@9.39.5)(typescript@5.9.3))(eslint@9.39.5)(typescript@5.9.3)
       '@typescript-eslint/parser': 8.76.0(eslint@9.39.5)(typescript@5.9.3)
       '@typescript-eslint/typescript-estree': 8.76.0(typescript@5.9.3)
       '@typescript-eslint/utils': 8.76.0(eslint@9.39.5)(typescript@5.9.3)
