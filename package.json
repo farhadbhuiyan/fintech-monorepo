@@ -7,22 +7,20 @@
   "packageManager": "pnpm@10.28.0",
   "scripts": {
     "dev": "pnpm --parallel --filter './apps/*' dev",
-
     "dev:corporate": "pnpm --filter @fintech/corporate-portal dev",
     "dev:customer": "pnpm --filter @fintech/customer-portal dev",
     "dev:admin": "pnpm --filter @fintech/admin-portal dev",
     "dev:branch": "pnpm --filter @fintech/branch-portal dev",
-
     "build": "pnpm -r --if-present build",
-
     "build:corporate": "pnpm --filter '@fintech/corporate-portal...' build",
     "build:customer": "pnpm --filter '@fintech/customer-portal...' build",
     "build:admin": "pnpm --filter '@fintech/admin-portal...' build",
     "build:branch": "pnpm --filter '@fintech/branch-portal...' build",
-
     "lint": "pnpm -r --if-present lint",
     "typecheck": "pnpm -r --if-present typecheck",
     "test": "pnpm -r --if-present test"
   },
-  "devDependencies": {}
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
 }
