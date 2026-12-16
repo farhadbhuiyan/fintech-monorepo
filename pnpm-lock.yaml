@@ -52,13 +52,65 @@ importers:
         specifier: ^8.4.4
         version: 8.4.4
 
-  apps/admin-portal: {}
+  apps/admin-portal:
+    dependencies:
+      '@fintech/icons':
+        specifier: workspace:*
+        version: link:../../design-system/icons
+      '@fintech/tokens':
+        specifier: workspace:*
+        version: link:../../design-system/tokens
+      '@fintech/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
+      '@fintech/utils':
+        specifier: workspace:*
+        version: link:../../packages/utils
 
-  apps/branch-portal: {}
+  apps/branch-portal:
+    dependencies:
+      '@fintech/icons':
+        specifier: workspace:*
+        version: link:../../design-system/icons
+      '@fintech/tokens':
+        specifier: workspace:*
+        version: link:../../design-system/tokens
+      '@fintech/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
+      '@fintech/utils':
+        specifier: workspace:*
+        version: link:../../packages/utils
 
-  apps/corporate-portal: {}
+  apps/corporate-portal:
+    dependencies:
+      '@fintech/icons':
+        specifier: workspace:*
+        version: link:../../design-system/icons
+      '@fintech/tokens':
+        specifier: workspace:*
+        version: link:../../design-system/tokens
+      '@fintech/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
+      '@fintech/utils':
+        specifier: workspace:*
+        version: link:../../packages/utils
 
-  apps/customer-portal: {}
+  apps/customer-portal:
+    dependencies:
+      '@fintech/icons':
+        specifier: workspace:*
+        version: link:../../design-system/icons
+      '@fintech/tokens':
+        specifier: workspace:*
+        version: link:../../design-system/tokens
+      '@fintech/ui':
+        specifier: workspace:*
+        version: link:../../packages/ui
+      '@fintech/utils':
+        specifier: workspace:*
+        version: link:../../packages/utils
 
   design-system/icons:
     dependencies:
@@ -1457,10 +1509,10 @@ snapshots:
       - supports-color
       - tsrs
 
-  '@typescript-eslint/eslint-plugin@8.76.0(@typescript-eslint/parser@8.76.0(eslint@9.39.5)(typescript@5.9.3))(eslint@9.39.5)(typescript@5.9.3)':
+  '@typescript-eslint/eslint-plugin@8.76.0(@typescript-eslint/parser@8.76.0(eslint@10.17.0)(typescript@5.9.3))(eslint@9.39.5)(typescript@5.9.3)':
     dependencies:
       '@eslint-community/regexpp': 4.12.4
-      '@typescript-eslint/parser': 8.76.0(eslint@9.39.5)(typescript@5.9.3)
+      '@typescript-eslint/parser': 8.76.0(eslint@10.17.0)(typescript@5.9.3)
       '@typescript-eslint/scope-manager': 8.76.0
       '@typescript-eslint/type-utils': 8.76.0(eslint@9.39.5)(typescript@5.9.3)
       '@typescript-eslint/utils': 8.76.0(eslint@9.39.5)(typescript@5.9.3)
@@ -2153,7 +2205,7 @@ snapshots:
 
   typescript-eslint@8.76.0(eslint@9.39.5)(typescript@5.9.3):
     dependencies:
-      '@typescript-eslint/eslint-plugin': 8.76.0(@typescript-eslint/parser@8.76.0(eslint@9.39.5)(typescript@5.9.3))(eslint@9.39.5)(typescript@5.9.3)
+      '@typescript-eslint/eslint-plugin': 8.76.0(@typescript-eslint/parser@8.76.0(eslint@10.17.0)(typescript@5.9.3))(eslint@9.39.5)(typescript@5.9.3)
       '@typescript-eslint/parser': 8.76.0(eslint@9.39.5)(typescript@5.9.3)
       '@typescript-eslint/typescript-estree': 8.76.0(typescript@5.9.3)
       '@typescript-eslint/utils': 8.76.0(eslint@9.39.5)(typescript@5.9.3)
