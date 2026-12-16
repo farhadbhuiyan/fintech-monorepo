@@ -1,0 +1,5 @@
+packages:
+  - "apps/*"
+  - "design-system/*"
+  - "packages/*"
+  - "tools/*"

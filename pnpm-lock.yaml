@@ -1,0 +1,29 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .: {}
+
+  apps/admin-portal: {}
+
+  apps/branch-portal: {}
+
+  apps/corporate-portal: {}
+
+  apps/customer-portal: {}
+
+  design-system/icons: {}
+
+  design-system/tokens: {}
+
+  packages/ui: {}
+
+  packages/utils: {}
+
+  tools/eslint-config: {}
+
+  tools/tsconfig: {}

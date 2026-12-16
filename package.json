@@ -2,8 +2,9 @@
   "name": "fintech-monorepo",
   "version": "1.0.0",
   "private": true,
-  "description": "Fintech frontend monorepo containing Corporate, Customer, Admin and Branch portals.",
+  "description": "A scalable fintech frontend monorepo for Corporate, Customer, Admin and Branch portals.",
   "license": "UNLICENSED",
+  "packageManager": "pnpm@10.28.0",
   "scripts": {},
   "devDependencies": {}
 }
