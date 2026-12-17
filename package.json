@@ -7,20 +7,24 @@
   "packageManager": "pnpm@10.28.0",
   "type": "module",
   "scripts": {
-    "dev": "pnpm --parallel --filter './apps/*' dev",
+    "dev": "turbo run dev --parallel",
     "dev:corporate": "pnpm --filter @fintech/corporate-portal dev",
     "dev:customer": "pnpm --filter @fintech/customer-portal dev",
     "dev:admin": "pnpm --filter @fintech/admin-portal dev",
     "dev:branch": "pnpm --filter @fintech/branch-portal dev",
-    "build": "pnpm -r --if-present build",
-    "build:corporate": "pnpm --filter '@fintech/corporate-portal...' build",
-    "build:customer": "pnpm --filter '@fintech/customer-portal...' build",
-    "build:admin": "pnpm --filter '@fintech/admin-portal...' build",
-    "build:branch": "pnpm --filter '@fintech/branch-portal...' build",
+
+    "build": "turbo run build",
+    "build:corporate": "turbo run build --filter=@fintech/corporate-portal...",
+    "build:customer": "turbo run build --filter=@fintech/customer-portal...",
+    "build:admin": "turbo run build --filter=@fintech/admin-portal...",
+    "build:branch": "turbo run build --filter=@fintech/branch-portal...",
+
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
-    "typecheck": "pnpm -r --if-present typecheck",
-    "test": "vitest run",
+
+    "typecheck": "turbo run typecheck",
+
+    "test": "turbo run test",
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage"
   },
@@ -39,6 +43,7 @@
     "eslint-plugin-react-refresh": "^0.5.8",
     "globals": "^17.15.0",
     "jsdom": "^26.1.0",
+    "turbo": "^2.11.17",
     "typescript": "^5.9.3",
     "typescript-eslint": "^8.76.0",
     "vite": "^8.4.4",
